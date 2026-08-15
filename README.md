@@ -52,9 +52,9 @@ I particularly enjoy building software that is **structured, maintainable, stron
 ## 🚀 Featured Projects
 
 ### Nexus ERP 
-[https://github.com/beowulf1416/nexus.data.sql.postgres]
-[https://github.com/beowulf1416/nexus.ws.rust]
-[https://github.com/beowulf1416/nexus.ui.ng]
+- [https://github.com/beowulf1416/nexus.data.sql.postgres]
+- [https://github.com/beowulf1416/nexus.ws.rust]
+- [https://github.com/beowulf1416/nexus.ui.ng]
 
 A business-oriented ERP platform designed around a **strongly typed, database-driven architecture**.
 
@@ -73,7 +73,10 @@ The goal is to build an ERP platform that favors explicit domain models and pred
 
 I also build native Linux applications using Rust, GTK4 and Relm4, including applications involving:
 
-- **Silo** [https://github.com/beowulf1416/silo]
+### Silo 
+[https://github.com/beowulf1416/silo]
+
+Database management client and query tool, built with Rust, Relm4 and GTK4.
 
 ---
 
@@ -97,8 +100,6 @@ I also build native Linux applications using Rust, GTK4 and Relm4, including app
 ## 📌 Engineering Philosophy
 
 > Build software that is explicit, maintainable, and designed to survive change.
-
-I prefer architectures where the **domain model, database model, and application behavior are clearly defined**.
 
 Some principles I value:
 
