@@ -23,8 +23,8 @@ I particularly enjoy building software that is **structured, maintainable, stron
 ### Databases
 
 - **PostgreSQL**
-- ** MySQL **
-- ** Oracle **
+- **MySQL**
+- **Oracle**
 - **Microsoft SQL Server**
 
 ### Frontend
